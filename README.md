@@ -23,5 +23,3 @@ I am a professional **Algorithmic Trading Developer** focused on creating robust
 *   **Services:** Open for commissions and custom development projects.
 
 ⭐️ *If you find my tools useful, check out my repositories below!*
-
-*
